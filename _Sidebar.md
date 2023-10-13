@@ -3,4 +3,4 @@
 
 -----------
 #### Modelo de dominio
-* [Listado de dominio de la aplicación](Listado-de-historias-de-usuario-Erik-Olier)
+* [Modelo de dominio de la aplicación](Listado-de-historias-de-usuario-Erik-Olier)
