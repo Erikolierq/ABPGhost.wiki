@@ -3,4 +3,4 @@
 
 -----------
 #### Modelo de dominio
-* [Modelo de dominio de la aplicación](Listado-de-historias-de-usuario-Erik-Olier)
+* [Modelo de dominio de la aplicación](https://github.com/Erikolierq/ABPGhost/wiki/Modelo-de-dominio-de-la-aplicaci%C3%B3n)
