@@ -1,2 +1,1 @@
- 
-![005](https://github.com/Erikolierq/ABPGhost/assets/142352460/22f4b57a-ed51-4e18-a17c-e0c1e69038f7)
+![GUI Model S1 (1)](https://github.com/Erikolierq/ABPGhost/assets/142352460/da4fcfa4-bc0d-4db6-b30e-36dd8dbd0078)
