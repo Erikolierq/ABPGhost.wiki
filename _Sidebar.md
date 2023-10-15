@@ -1,5 +1,5 @@
 #### Modelo GUI
-* [Modelo GUI de la aplicación](Modelo-conceptual-Erik-Olier)
+* [Modelo GUI de la aplicación](https://github.com/Erikolierq/ABPGhost/wiki/Modelo-GUI-de-la-aplicaci%C3%B3n)
 
 -----------
 #### Modelo de dominio
